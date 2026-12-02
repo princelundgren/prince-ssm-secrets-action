@@ -13,9 +13,10 @@ account id, role, path or parameter name of a real deployment: examples use
 - **The scripts run on bash 3.2** (macOS runners): no associative arrays, `mapfile` or `${var,,}`.
   CI runs only bash 5 on Ubuntu, so check on a Mac with `BASH_UNDER_TEST=/bin/bash ./tests/run.sh`.
 - **Every action is pinned by full commit SHA** with its version in a comment; Dependabot moves the
-  pins. actionlint's version and checksum in `test.yml` move together, by hand. The one exception
-  is the Claude review's reusable workflow at a major-version tag (`@v2`), which its maintainer
-  moves on purpose. It reads the Claude token from AWS Systems Manager over GitHub OIDC, so this
+  pins. actionlint's version and checksum in `test.yml` move together, by hand. The exceptions
+  are the Claude review's reusable workflow at a major-version tag (`@v2`) and the Gemini review's
+  at `@v1` (it runs only on the maintainer's `gemini-review` label), which their maintainer
+  moves on purpose. They read their API tokens from AWS Systems Manager over GitHub OIDC, so this
   repository holds a `CI_SECRETS_AWS_ACCOUNT` secret, not a token.
 - **CI** runs on GitHub-hosted runners only, never with `pull_request_target` or `workflow_run`.
 
