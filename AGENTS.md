@@ -15,7 +15,7 @@ account id, role, path or parameter name of a real deployment: examples use
 - **Every action is pinned by full commit SHA** with its version in a comment; Dependabot moves the
   pins. actionlint's version and checksum in `test.yml` move together, by hand. The exception is
   the AI review (`.github/workflows/ai-review.yml`), which calls
-  `princelundgren/prince-gemini-pr-review-workflow/.github/workflows/ai-review.yml@v1` at its
+  `princelundgren/prince-ai-review-workflow/.github/workflows/ai-review.yml@v1` at its
   moving `v1` tag on every ready pull request push the maintainer makes. The called workflow reads
   its API token from AWS Systems Manager over GitHub OIDC, so this repository holds a
   `CI_SECRETS_AWS_ACCOUNT` secret, not a token.
