@@ -1,5 +1,7 @@
 # prince-ssm-secrets-action
 
+<img src="docs/icon.svg" alt="" width="88" height="88">
+
 [![Test](https://github.com/princelundgren/prince-ssm-secrets-action/actions/workflows/test.yml/badge.svg)](https://github.com/princelundgren/prince-ssm-secrets-action/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
